@@ -11,7 +11,8 @@
 5. Edit `instagram_accounts.csv` with real SME handles for **Ireland** and **Nigeria**.
 6. Run the Instagram ingest:
    - `python ingest_apify_instagram.py instagram_accounts.csv`
-7. Open Jupyter and run `01_eda_and_ml_instagram.ipynb` to explore and model.
+7. Open Jupyter and run `eda_and_ml_instagram.ipynb` to explore and model.
+8. Run step 5, 6, and 7 again for tiktok and facebook
 
 ## Notes
 - Replace `ACTOR_ID` in `ingest_apify_instagram.py` if your Apify account uses a different Instagram actor.
